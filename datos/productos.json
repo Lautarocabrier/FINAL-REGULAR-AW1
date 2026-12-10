@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "nombre": "Café Brasil",
+    "categoria": "Café",
+    "precio": 8500,
+    "descripcion": "250 g · tostado medio",
+    "imagen": "img/brasil.svg"
+  },
+  {
+    "id": 2,
+    "nombre": "Café Colombia",
+    "categoria": "Café",
+    "precio": 9800,
+    "descripcion": "250 g · notas de caramelo",
+    "imagen": "img/colombia.svg"
+  },
+  {
+    "id": 3,
+    "nombre": "Café blend de la casa",
+    "categoria": "Café",
+    "precio": 7900,
+    "descripcion": "250 g · sabor equilibrado",
+    "imagen": "img/blend.svg"
+  },
+  {
+    "id": 4,
+    "nombre": "Prensa francesa",
+    "categoria": "Accesorios",
+    "precio": 19500,
+    "descripcion": "350 ml · vidrio",
+    "imagen": "img/prensa.svg"
+  },
+  {
+    "id": 5,
+    "nombre": "Taza de cerámica",
+    "categoria": "Accesorios",
+    "precio": 6800,
+    "descripcion": "250 ml · color crema",
+    "imagen": "img/taza.svg"
+  },
+  {
+    "id": 6,
+    "nombre": "Filtros de papel",
+    "categoria": "Accesorios",
+    "precio": 4500,
+    "descripcion": "Pack de 40 unidades",
+    "imagen": "img/filtros.svg"
+  }
+]
